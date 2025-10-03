@@ -135,25 +135,33 @@
                     <div class="elemento-info">
                         <h4>&lt;strong&gt;</h4>
                         <p>Texto con importancia fuerte</p>
-                        <p class="example">&lt;strong&gt;</p>
+                        <pre><code>
+                        &lt;strong&gt;Texto importante&lt;/strong&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;em&gt;</h4>
                         <p>Texto enfatizado</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;em&gt;Texto enfatizado&lt;/em&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;span&gt;</h4>
                         <p>Contenedor inline generico</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;span class=&quot;highlight&quot;&gt;Texto&lt;/span&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;br&gt;</h4>
                         <p>Salto de linea</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        Primera línea&lt;br&gt;Segunda línea
+                        </code></pre>
                     </div>
                 </div>
 
@@ -163,37 +171,53 @@
                 <h3>Listas</h3>
 
                 <div class="elementos-info">
-
                     <div class="elemento-info">
                         <h4>&lt;ul&gt;</h4>
                         <p>Lista no ordenada</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;ul&gt;
+                        &lt;li&gt;Elemento 1&lt;/li&gt;
+                        &lt;li&gt;Elemento 2&lt;/li&gt;
+                        &lt;/ul&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;ol&gt;</h4>
                         <p>Lista ordenada</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;ol&gt;
+                        &lt;li&gt;Primer elemento&lt;/li&gt;
+                        &lt;li&gt;Segundo elemento&lt;/li&gt;
+                        &lt;/ol&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;li&gt;</h4>
                         <p>Elemento de lista</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;li&gt;Elemento de la lista&lt;/li&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;dl&gt;</h4>
                         <p>Lista de definiciones</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;dl&gt;
+                        &lt;dt&gt;Término&lt;/dt&gt;
+                        &lt;dd&gt;Definición&lt;/dd&gt;
+                        &lt;/dl&gt;
+                        </code></pre>
                     </div>
+
                 </div>
 
             </div>
 
             <div class="info-card">
                 <h3>Formularios</h3>
-
                 <div class="elementos-info">
 
                     <div class="elemento-info">
@@ -204,7 +228,11 @@
                             <p>method</p>
                             <p>enctype</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;form action="procesar.php" method="post"&gt;
+                        &lt;input type="text" name="usuario"&gt;
+                        &lt;/form&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
@@ -217,34 +245,45 @@
                             <p>placeholder</p>
                             <p>required</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;input type="text" name="usuario" placeholder="Escribe tu nombre" required&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;textarea&gt;</h4>
-                        <p>Area de texto multilinea</p>
+                        <p>Área de texto multilínea</p>
                         <div class="atributos-elemento">
                             <p>rows</p>
                             <p>cols</p>
                             <p>placeholder</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;textarea rows="4" cols="30" placeholder="Escribe aquí"&gt;&lt;/textarea&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;select&gt;</h4>
                         <p>Lista desplegable de opciones</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;select&gt;
+                        &lt;option&gt;Opción 1&lt;/option&gt;
+                        &lt;option&gt;Opción 2&lt;/option&gt;
+                        &lt;/select&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
-                        <h4>&lt;button&gt;</h4>
-                        <p>Boton clickable</p>
+                    <h4>&lt;button&gt;</h4>
+                        <p>Botón clickable</p>
                         <div class="atributos-elemento">
                             <p>type</p>
                             <p>onclick</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
@@ -253,7 +292,9 @@
                         <div class="atributos-elemento">
                             <p>for</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;label for="usuario"&gt;Nombre:&lt;/label&gt;
+                        </code></pre>
                     </div>
 
                 </div>
@@ -262,8 +303,8 @@
 
             <div class="info-card">
                 <h3>Media</h3>
-
                 <div class="elementos-info">
+
                     <div class="elemento-info">
                         <h4>&lt;img&gt;</h4>
                         <p>Imagen</p>
@@ -273,7 +314,9 @@
                             <p>width</p>
                             <p>height</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;img src="foto.jpg" alt="Foto de ejemplo" width="200"&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
@@ -285,7 +328,9 @@
                             <p>autoplay</p>
                             <p>loop</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;video src="video.mp4" controls width="320"&gt;&lt;/video&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
@@ -296,44 +341,55 @@
                             <p>controls</p>
                             <p>autoplay</p>
                         </div>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;audio src="audio.mp3" controls&gt;&lt;/audio&gt;
+                    </code></pre>
+                    
                     </div>
+
                 </div>
 
             </div>
 
             <div class="info-card">
                 <h3>Atributos Globales</h3>
-
                 <div class="elementos-info">
 
                     <div class="elemento-info">
                         <h4>id</h4>
-                        <p>Identificador unico del elemento</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <p>Identificador único del elemento</p>
+                        <pre><code>
+                        &lt;div id="principal"&gt;&lt;/div&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>class</h4>
                         <p>Clases CSS del elemento</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;p class="texto"&gt;Hola&lt;/p&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
-                        <h4>tittle</h4>
-                        <p>Informacion adicional (tooltip)</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <h4>title</h4>
+                        <p>Información adicional (tooltip)</p>
+                        <pre><code>
+                        &lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;
+                        </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>data-*</h4>
                         <p>Atributos de datos personalizados</p>
-                        <p class="example">&lt;footer&gt;</p>
+                        <pre><code>
+                        &lt;div data-user="123"&gt;Usuario&lt;/div&gt;
+                        </code></pre>
                     </div>
 
                 </div>
-                
             </div>
+
 
         </div>
 
