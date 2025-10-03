@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
     <title>HTML & CSS Cheat Sheet</title>
 </head>
 <body>
@@ -12,12 +16,18 @@
     </header>
 
     <div>
-        <div>
-            <p>HTML</p>
-            <p>CSS</p>
+        <div class="topics-sec">
+            <div class="sec">
+                <i class="fa-solid fa-code"></i>
+                <p>HTML</p>
+            </div>
+            <div class="sec">
+                <i class="fa-solid fa-palette"></i>
+                <p>CSS</p>
+            </div>
         </div>
 
-        <div>
+        <div class="language-info">
             <h2>HyperText Markup Language</h2>
             <p>HTML es el lenguaje de marcado estandar para crear paginas web. Define la estructura y el contenido de documentos mediante elementos y atributos</p>
         </div>
@@ -45,8 +55,7 @@
                     <div class="elemento-info">
                         <h4>&lt;head&gt;</h4>
                         <p>Contiene los metadatos del documento</p>
-                        <pre><code>
-                        &lt;head&gt;
+                        <pre><code>&lt;head&gt;
                         &lt;title&gt;Mi página&lt;/title&gt;
                         &lt;/head&gt;
                         </code></pre>
@@ -55,8 +64,7 @@
                     <div class="elemento-info">
                         <h4>&lt;body&gt;</h4>
                         <p>Contiene el contenido visible de la pagina</p>
-                        <pre><code>
-                        &lt;body&gt;
+                        <pre><code>&lt;body&gt;
                         &lt;h1&gt;Hola mundo&lt;/h1&gt;
                         &lt;/body&gt;
                         </code></pre>
@@ -65,8 +73,7 @@
                     <div class="elemento-info">
                         <h4>&lt;header&gt;</h4>
                         <p>Representa el encabezado de una seccion</p>
-                        <pre><code>
-                        &lt;header&gt;
+                        <pre><code>&lt;header&gt;
                         &lt;nav&gt;...&lt;/nav&gt;
                         &lt;/header&gt;
                         </code></pre>
@@ -75,8 +82,7 @@
                     <div class="elemento-info">
                         <h4>&lt;main&gt;</h4>
                         <p>Contenido principal del documento</p>
-                        <pre><code>
-                        &lt;main&gt;
+                        <pre><code>&lt;main&gt;
                         &lt;article&gt;...&lt;/article&gt;
                         &lt;/main&gt;
                         </code></pre>
@@ -85,8 +91,7 @@
                     <div class="elemento-info">
                         <h4>&lt;footer&gt;</h4>
                         <p>Pie de pagina</p>
-                        <pre><code>
-                        &lt;footer&gt;
+                        <pre><code>&lt;footer&gt;
                         &lt;p&gt;&amp;copy; 2024&lt;/p&gt;
                         &lt;/footer&gt;
                         </code></pre>
@@ -104,8 +109,7 @@
                     <div class="elemento-info">
                         <h4>&lt;h1&gt; - &lt;h6&gt;</h4>
                         <p>Encabezados de diferentes niveles</p>
-                        <pre><code>
-                        &lt;h1&gt;Título principal&lt;/h1&gt;
+                        <pre><code>&lt;h1&gt;Título principal&lt;/h1&gt;
                         &lt;h2&gt;Subtítulo&lt;/h2&gt;
                         </code></pre>
 
@@ -114,8 +118,7 @@
                     <div class="elemento-info">
                         <h4>&lt;p&gt;</h4>
                         <p>Parrafo de texto</p>
-                        <pre><code>
-                        &lt;p&gt;Este es un párrafo.&lt;/p&gt;
+                        <pre><code>&lt;p&gt;Este es un párrafo.&lt;/p&gt;
                         </code></pre>
                     </div>
 
@@ -127,40 +130,35 @@
                             <p>target</p>
                             <p>rel</p>
                         </div>
-                        <pre><code>
-                        &lt;a href=&quot;https://example.com&quot; target=&quot;_blank&quot;&gt;Enlace&lt;/a&gt;
+                        <pre><code>&lt;a href=&quot;https://example.com&quot; target=&quot;_blank&quot;&gt;Enlace&lt;/a&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;strong&gt;</h4>
                         <p>Texto con importancia fuerte</p>
-                        <pre><code>
-                        &lt;strong&gt;Texto importante&lt;/strong&gt;
+                        <pre><code>&lt;strong&gt;Texto importante&lt;/strong&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;em&gt;</h4>
                         <p>Texto enfatizado</p>
-                        <pre><code>
-                        &lt;em&gt;Texto enfatizado&lt;/em&gt;
+                        <pre><code>&lt;em&gt;Texto enfatizado&lt;/em&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;span&gt;</h4>
                         <p>Contenedor inline generico</p>
-                        <pre><code>
-                        &lt;span class=&quot;highlight&quot;&gt;Texto&lt;/span&gt;
+                        <pre><code>&lt;span class=&quot;highlight&quot;&gt;Texto&lt;/span&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;br&gt;</h4>
                         <p>Salto de linea</p>
-                        <pre><code>
-                        Primera línea&lt;br&gt;Segunda línea
+                        <pre><code>Primera línea&lt;br&gt;Segunda línea
                         </code></pre>
                     </div>
                 </div>
@@ -174,8 +172,7 @@
                     <div class="elemento-info">
                         <h4>&lt;ul&gt;</h4>
                         <p>Lista no ordenada</p>
-                        <pre><code>
-                        &lt;ul&gt;
+                        <pre><code>&lt;ul&gt;
                         &lt;li&gt;Elemento 1&lt;/li&gt;
                         &lt;li&gt;Elemento 2&lt;/li&gt;
                         &lt;/ul&gt;
@@ -185,8 +182,7 @@
                     <div class="elemento-info">
                         <h4>&lt;ol&gt;</h4>
                         <p>Lista ordenada</p>
-                        <pre><code>
-                        &lt;ol&gt;
+                        <pre><code>&lt;ol&gt;
                         &lt;li&gt;Primer elemento&lt;/li&gt;
                         &lt;li&gt;Segundo elemento&lt;/li&gt;
                         &lt;/ol&gt;
@@ -196,16 +192,14 @@
                     <div class="elemento-info">
                         <h4>&lt;li&gt;</h4>
                         <p>Elemento de lista</p>
-                        <pre><code>
-                        &lt;li&gt;Elemento de la lista&lt;/li&gt;
+                        <pre><code>&lt;li&gt;Elemento de la lista&lt;/li&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;dl&gt;</h4>
                         <p>Lista de definiciones</p>
-                        <pre><code>
-                        &lt;dl&gt;
+                        <pre><code>&lt;dl&gt;
                         &lt;dt&gt;Término&lt;/dt&gt;
                         &lt;dd&gt;Definición&lt;/dd&gt;
                         &lt;/dl&gt;
@@ -228,8 +222,7 @@
                             <p>method</p>
                             <p>enctype</p>
                         </div>
-                        <pre><code>
-                        &lt;form action="procesar.php" method="post"&gt;
+                        <pre><code>&lt;form action="procesar.php" method="post"&gt;
                         &lt;input type="text" name="usuario"&gt;
                         &lt;/form&gt;
                         </code></pre>
@@ -245,8 +238,7 @@
                             <p>placeholder</p>
                             <p>required</p>
                         </div>
-                        <pre><code>
-                        &lt;input type="text" name="usuario" placeholder="Escribe tu nombre" required&gt;
+                        <pre><code>&lt;input type="text" name="usuario" placeholder="Escribe tu nombre" required&gt;
                         </code></pre>
                     </div>
 
@@ -258,16 +250,14 @@
                             <p>cols</p>
                             <p>placeholder</p>
                         </div>
-                        <pre><code>
-                        &lt;textarea rows="4" cols="30" placeholder="Escribe aquí"&gt;&lt;/textarea&gt;
+                        <pre><code>&lt;textarea rows="4" cols="30" placeholder="Escribe aquí"&gt;&lt;/textarea&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>&lt;select&gt;</h4>
                         <p>Lista desplegable de opciones</p>
-                        <pre><code>
-                        &lt;select&gt;
+                        <pre><code>&lt;select&gt;
                         &lt;option&gt;Opción 1&lt;/option&gt;
                         &lt;option&gt;Opción 2&lt;/option&gt;
                         &lt;/select&gt;
@@ -281,8 +271,7 @@
                             <p>type</p>
                             <p>onclick</p>
                         </div>
-                        <pre><code>
-                        &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+                        <pre><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;
                         </code></pre>
                     </div>
 
@@ -292,8 +281,7 @@
                         <div class="atributos-elemento">
                             <p>for</p>
                         </div>
-                        <pre><code>
-                        &lt;label for="usuario"&gt;Nombre:&lt;/label&gt;
+                        <pre><code>&lt;label for="usuario"&gt;Nombre:&lt;/label&gt;
                         </code></pre>
                     </div>
 
@@ -314,8 +302,7 @@
                             <p>width</p>
                             <p>height</p>
                         </div>
-                        <pre><code>
-                        &lt;img src="foto.jpg" alt="Foto de ejemplo" width="200"&gt;
+                        <pre><code>&lt;img src="foto.jpg" alt="Foto de ejemplo" width="200"&gt;
                         </code></pre>
                     </div>
 
@@ -328,8 +315,7 @@
                             <p>autoplay</p>
                             <p>loop</p>
                         </div>
-                        <pre><code>
-                        &lt;video src="video.mp4" controls width="320"&gt;&lt;/video&gt;
+                        <pre><code>&lt;video src="video.mp4" controls width="320"&gt;&lt;/video&gt;
                         </code></pre>
                     </div>
 
@@ -341,8 +327,7 @@
                             <p>controls</p>
                             <p>autoplay</p>
                         </div>
-                        <pre><code>
-                        &lt;audio src="audio.mp3" controls&gt;&lt;/audio&gt;
+                        <pre><code>&lt;audio src="audio.mp3" controls&gt;&lt;/audio&gt;
                     </code></pre>
                     
                     </div>
@@ -358,45 +343,41 @@
                     <div class="elemento-info">
                         <h4>id</h4>
                         <p>Identificador único del elemento</p>
-                        <pre><code>
-                        &lt;div id="principal"&gt;&lt;/div&gt;
+                        <pre><code>&lt;div id="principal"&gt;&lt;/div&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>class</h4>
                         <p>Clases CSS del elemento</p>
-                        <pre><code>
-                        &lt;p class="texto"&gt;Hola&lt;/p&gt;
+                        <pre><code>&lt;p class="texto"&gt;Hola&lt;/p&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>title</h4>
                         <p>Información adicional (tooltip)</p>
-                        <pre><code>
-                        &lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;
+                        <pre><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;
                         </code></pre>
                     </div>
 
                     <div class="elemento-info">
                         <h4>data-*</h4>
                         <p>Atributos de datos personalizados</p>
-                        <pre><code>
-                        &lt;div data-user="123"&gt;Usuario&lt;/div&gt;
+                        <pre><code>&lt;div data-user="123"&gt;Usuario&lt;/div&gt;
                         </code></pre>
                     </div>
 
                 </div>
-            </div>
 
+            </div>
 
         </div>
 
     </div>
 
     <footer>
-        <p>2025 Nataly Rodriguez</p>
+        <p></p>
     </footer>
 </body>
 </html>
